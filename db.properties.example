@@ -1,0 +1,20 @@
+# ============================================================
+#  CONFIGURATION CONNEXION MYSQL — Club Vidéo
+# ============================================================
+#  1. Copiez ce fichier et renommez-le : db.properties
+#  2. Renseignez vos propres identifiants MySQL ci-dessous
+#  3. Ne committez JAMAIS le fichier db.properties sur GitHub
+# ============================================================
+
+db.host=localhost
+db.port=3306
+db.name=club_video
+
+# Remplacez par vos identifiants MySQL
+db.user=root
+db.pass=
+
+# ── Exemples selon votre stack ────────────────────────────────
+#  XAMPP (défaut)  →  db.user=root   db.pass=
+#  WAMP (défaut)   →  db.user=root   db.pass=
+#  MySQL Serveur   →  db.pass=VotreMotDePasse
